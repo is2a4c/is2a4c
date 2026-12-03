@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ISAAC — боты, автоматизация, инструменты для AI-агентов">
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="#0B0B0C" stroke="#1F1F23"/>
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="12" letter-spacing="3" fill="#71717A">
+    <text x="64" y="52">IS2A4C</text>
+    <text x="1136" y="52" text-anchor="end">С 2021</text>
+  </g>
+  <text x="62" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="118" font-weight="700" letter-spacing="-4" fill="#FAFAFA">ISAAC</text>
+  <rect x="64" y="192" width="120" height="4" fill="#FF5C35"/>
+  <text x="64" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#A1A1AA">Боты, автоматизация и инструменты для AI-агентов</text>
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#71717A" text-anchor="end">
+    <text x="1136" y="104">STACK</text>
+    <text x="1136" y="136">PYTHON</text>
+    <text x="1136" y="162">JAVASCRIPT</text>
+    <text x="1136" y="188">TYPESCRIPT</text>
+  </g>
+  <line x1="64" y1="258" x2="1136" y2="258" stroke="#1F1F23"/>
+  <text x="64" y="282" font-family="Cascadia Mono, Consolas, monospace" font-size="12" letter-spacing="2" fill="#71717A">GITHUB.COM/IS2A4C</text>
+</svg>

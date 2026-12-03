@@ -1,27 +1,25 @@
-# ISAAC
+<img src="assets/header.svg" alt="ISAAC — боты, автоматизация и инструменты для AI-агентов" width="100%">
 
-Пишу ботов и автоматизацию: Telegram, MAX, Discord. Ещё делаю инструменты
-для Claude Code. На GitHub с 2021 года, участник [ZeroByte-RU](https://github.com/ZeroByte-RU).
+Пишу ботов и автоматизацию. Основное — Telegram, MAX и Discord; ещё инструменты
+для Claude Code. Участник [ZeroByte-RU](https://github.com/ZeroByte-RU).
 
-Python, JavaScript, TypeScript, Node.js, MongoDB, SQLite, Docker, PowerShell, Proxmox.
+## 01 · Проекты
 
-## Проекты
+### SLAYBOT
 
-### [SLAYBOT](https://github.com/is2a4c/SLAYBOT)
-
-Discord-бот для модерации и жизни сервера: AutoMod, OCR-детект спама
-по картинкам, музыка через Lavalink, тикеты, экономика и розыгрыши.
-Тяжёлые OCR- и vision-задачи могут уходить на SlayNode — отдельные воркеры,
+Discord-платформа для модерации и жизни сервера: AutoMod, OCR-детект спама
+по картинкам, музыка через Lavalink, тикеты, экономика, розыгрыши.
+OCR- и vision-задачи могут уходить на SlayNode — отдельные воркеры,
 которым не передаются токен бота и доступ к MongoDB.
 
 `Node.js 24` `discord.js v14` `MongoDB` `Lavalink`
 
-[Код](https://github.com/is2a4c/SLAYBOT) ·
-[Добавить на сервер](https://discord.com/api/oauth2/authorize?client_id=1228720060219129856&scope=bot+applications.commands&permissions=1374891928950) ·
-[Документация](https://github.com/is2a4c/SLAYBOT/blob/main/docs/SUMMARY.md) ·
-[Сайт](https://slaybot.televibe.host/slaybot)
+[код](https://github.com/is2a4c/SLAYBOT) ·
+[добавить на сервер](https://discord.com/api/oauth2/authorize?client_id=1228720060219129856&scope=bot+applications.commands&permissions=1374891928950) ·
+[документация](https://github.com/is2a4c/SLAYBOT/blob/main/docs/SUMMARY.md) ·
+[сайт](https://slaybot.televibe.host/slaybot)
 
-### [telegram_bot_schedules](https://github.com/is2a4c/telegram_bot_schedules)
+### telegram_bot_schedules
 
 Бот расписаний медиа-команды. Собирает график с равномерной нагрузкой,
 опрашивает каждого назначенного, ищет замены и публикует готовый текст.
@@ -30,7 +28,9 @@ Discord-бот для модерации и жизни сервера: AutoMod, 
 
 `Python` `aiogram 3` `SQLite` `Telegram` `MAX`
 
-### [claude-mods](https://github.com/is2a4c/claude-mods)
+[код](https://github.com/is2a4c/telegram_bot_schedules)
+
+### claude-mods
 
 Плагины для Claude Code без зависимостей. `pulse` держит на виду баланс
 DeepSeek и цену текущей сессии, `budget` ведёт журнал расходов и считает
@@ -42,26 +42,44 @@ DeepSeek и цену текущей сессии, `budget` ведёт журна
 /plugin install pulse --marketplace is2a4c/claude-mods
 ```
 
-### [EpicStudia](https://github.com/is2a4c/EpicStudia) · [API](https://github.com/is2a4c/EpicStudiaApi)
+### EpicStudia · [API](https://github.com/is2a4c/EpicStudiaApi)
 
 Веб-приложение для фильмов: просмотр, комментарии, пользователи.
 Серверная часть вынесена в отдельный репозиторий.
 
 `JavaScript` `GitHub Actions`
 
-### [schedule-parser](https://github.com/is2a4c/schedule-parser)
+[код](https://github.com/is2a4c/EpicStudia)
+
+### schedule-parser
 
 CLI для PDF с изменениями расписания: разбирает файл, отдаёт таблицу или JSON
 и умеет править сохранённое расписание.
 
 `Python 3.10+`
 
-## Ещё
+[код](https://github.com/is2a4c/schedule-parser)
+
+---
+
+## 02 · Сейчас
+
+- **SLAYBOT v3** — распределённые воркеры и OCR-детект.
+- **telegram_bot_schedules** — автопилот, замены и публикация расписания.
+- **claude-mods** — три плагина: `pulse`, `budget`, `deepseek-peak`.
+
+## 03 · Стек
+
+**Боты** — Python, aiogram, discord.js, Telegram Bot API, MAX  
+**Данные** — MongoDB, SQLite  
+**Инфраструктура** — Docker, GitHub Actions, Proxmox, PowerShell
+
+## 04 · Ещё
 
 - [AiAssist](https://github.com/is2a4c/AiAssist) — ассистент на Python с Rust-частью.
 - [TgAIBotForTheStars](https://github.com/is2a4c/TgAIBotForTheStars) — шаблон Telegram-бота на aiogram 3.
 - ZeroByte-RU — закрытый ZErp, в нём я веду ботовую часть.
 
-## Связь
+## 05 · Связь
 
 Issues в репозиториях. Discord — [сервер SLAYBOT](https://discord.gg/6D5ZpJy4Eg).

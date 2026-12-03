@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="EpicStudia">
+  <rect x="0.5" y="0.5" width="479" height="149" rx="14" fill="#0E0E10" stroke="#1F1F23"/>
+  <text x="32" y="40" font-family="Cascadia Mono, Consolas, monospace" font-size="11" letter-spacing="2" fill="#FF5C35">04</text>
+  <text x="32" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#FAFAFA">EpicStudia</text>
+  <text x="32" y="101" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">Сайт для фильмов и комментариев.</text>
+  <circle cx="37" cy="124" r="4" fill="#F7DF1E"/>
+  <text x="49" y="128" font-family="Cascadia Mono, Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#71717A">JAVASCRIPT</text>
+  <text x="448" y="128" font-family="Cascadia Mono, Consolas, monospace" font-size="11" fill="#71717A" text-anchor="end">★ 1</text>
+</svg>

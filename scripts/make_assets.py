@@ -115,11 +115,12 @@ def langs_svg(totals: Counter) -> str:
     lx = 40
     values = [(n, s / grand * 100) for n, s in items]
     for name, pct in values:
+        label = f"{esc(name)} {pct:.0f}%"
         legend.append(
             f'<circle cx="{lx + 4}" cy="88" r="4" fill="{LANG_COLORS.get(name, DIM)}"/>'
-            f'<text x="{lx + 16}" y="92" font-family="{MONO}" font-size="11" fill="{MUTED}">{esc(name)} {pct:.0f}%</text>'
+            f'<text x="{lx + 14}" y="92" font-family="{MONO}" font-size="11" fill="{MUTED}">{label}</text>'
         )
-        lx += 34 + len(name) * 6.9
+        lx += 14 + len(label) * 6.6 + 26
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Языки">
   <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="16" fill="{CARD}" stroke="{BORDER}"/>
   <text x="40" y="34" font-family="{MONO}" font-size="11" letter-spacing="2.5" fill="{DIM}">ЯЗЫКИ</text>
@@ -166,9 +167,9 @@ def heatmap_svg(counts: dict[date, int]) -> str:
         f'fill="{DIM}" text-anchor="end">{label}</text>'
         for row, label in [(0, "пн"), (2, "ср"), (4, "пт")]
     ]
-    legend_x = w - 40 - 5 * (cell + 2)
+    legend_x = 960 - (5 * (cell + 2) + 10 + 40)
     legend = "".join(
-        f'<rect x="{legend_x + i * (cell + 2)}" y="{h - 30}" width="{cell}" height="{cell}" rx="2.5" fill="{palette[i]}"/>'
+        f'<rect x="{legend_x + i * (cell + 2)}" y="{h - 28}" width="{cell}" height="{cell}" rx="2.5" fill="{palette[i]}"/>'
         for i in range(5)
     )
     total = sum(counts.values())
@@ -179,9 +180,9 @@ def heatmap_svg(counts: dict[date, int]) -> str:
   {''.join(months)}
   {''.join(weekdays)}
   {''.join(cells)}
-  <text x="{legend_x - 26}" y="{h - 20}" font-family="{MONO}" font-size="9.5" fill="{DIM}" text-anchor="end">меньше</text>
+  <text x="{legend_x - 18}" y="{h - 18}" font-family="{MONO}" font-size="9.5" fill="{DIM}" text-anchor="end">меньше</text>
   {legend}
-  <text x="{legend_x + 5 * (cell + 2) + 8}" y="{h - 20}" font-family="{MONO}" font-size="9.5" fill="{DIM}">больше</text>
+  <text x="{legend_x + 5 * (cell + 2) + 10}" y="{h - 18}" font-family="{MONO}" font-size="9.5" fill="{DIM}">больше</text>
 </svg>'''
 
 

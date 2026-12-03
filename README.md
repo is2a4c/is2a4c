@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="ISAAC" width="100%">
+<img src="assets/header.svg?v=2" alt="ISAAC" width="100%">
 
 Пишу ботов для Telegram, MAX и Discord. Ещё — инструменты для Claude Code.
 
@@ -7,22 +7,22 @@
 
 ## Статистика
 
-<img src="assets/stats.svg" alt="Статистика" width="100%">
+<img src="assets/stats.svg?v=2" alt="Статистика" width="100%">
 
-<img src="assets/heatmap.svg" alt="Активность за год" width="100%">
+<img src="assets/heatmap.svg?v=2" alt="Активность за год" width="100%">
 
-<img src="assets/langs.svg" alt="Языки" width="100%">
+<img src="assets/langs.svg?v=2" alt="Языки" width="100%">
 
 ## Проекты
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/is2a4c/SLAYBOT"><img src="assets/cards/slaybot.svg" alt="SLAYBOT" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/is2a4c/telegram_bot_schedules"><img src="assets/cards/schedules.svg" alt="telegram_bot_schedules" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/is2a4c/SLAYBOT"><img src="assets/cards/slaybot.svg?v=2" alt="SLAYBOT" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/is2a4c/telegram_bot_schedules"><img src="assets/cards/schedules.svg?v=2" alt="telegram_bot_schedules" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/is2a4c/claude-mods"><img src="assets/cards/claude-mods.svg" alt="claude-mods" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/is2a4c/EpicStudia"><img src="assets/cards/epicstudia.svg" alt="EpicStudia" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/is2a4c/claude-mods"><img src="assets/cards/claude-mods.svg?v=2" alt="claude-mods" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/is2a4c/EpicStudia"><img src="assets/cards/epicstudia.svg?v=2" alt="EpicStudia" width="100%"></a></td>
 </tr>
 </table>
 
